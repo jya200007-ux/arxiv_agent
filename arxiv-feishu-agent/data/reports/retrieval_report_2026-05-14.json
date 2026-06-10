@@ -1,0 +1,58 @@
+{
+  "date": "2026-05-14",
+  "topics": [
+    {
+      "name": "rag",
+      "display_name": "RAG",
+      "configured_query_count": 5,
+      "executed_query_count": 2,
+      "cache_hit_query_count": 0,
+      "real_request_query_count": 2,
+      "failed_query_count": 0,
+      "raw_paper_count": 6,
+      "deduped_paper_count": 3,
+      "duplicate_count": 3,
+      "selected_paper_count": 3,
+      "query_stats": [
+        {
+          "query": "retrieval augmented generation",
+          "paper_count": 3,
+          "cache_hit": false,
+          "status": "success"
+        },
+        {
+          "query": "agentic retrieval augmented generation",
+          "paper_count": 3,
+          "cache_hit": false,
+          "status": "success"
+        }
+      ],
+      "selected_papers": [
+        {
+          "title": "Analytical Fluxes from Generic Schwarzschild Geodesics",
+          "url": "https://arxiv.org/abs/2605.13847v1",
+          "matched_queries": [
+            "retrieval augmented generation",
+            "agentic retrieval augmented generation"
+          ]
+        },
+        {
+          "title": "Fields where torsion forms decompose",
+          "url": "https://arxiv.org/abs/2605.13844v1",
+          "matched_queries": [
+            "retrieval augmented generation",
+            "agentic retrieval augmented generation"
+          ]
+        },
+        {
+          "title": "EVA-Bench: A New End-to-end Framework for Evaluating Voice Agents",
+          "url": "https://arxiv.org/abs/2605.13841v1",
+          "matched_queries": [
+            "retrieval augmented generation",
+            "agentic retrieval augmented generation"
+          ]
+        }
+      ]
+    }
+  ]
+}

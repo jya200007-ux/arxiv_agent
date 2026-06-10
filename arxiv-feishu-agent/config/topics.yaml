@@ -1,0 +1,29 @@
+retrieval:
+  max_queries_per_topic: 2  #每个主题最多执行几条 query
+  max_results_per_query: 3  #每条 query 最多返回几条结果
+  sleep_seconds: 3  #每次查询后等待几秒钟，以避免过于频繁的请求
+  max_retries: 1  #如果查询失败，最多重试几次
+  cache_enabled: true  #是否启用查询结果缓存，启用后相同的查询将直接返回缓存结果，避免重复查询
+
+topics:
+  - name: rag
+    display_name: RAG
+    enabled: true
+    queries:
+      - retrieval augmented generation
+      - agentic retrieval augmented generation
+      - graph retrieval augmented generation
+      - retrieval augmented generation evaluation
+      - retrieval augmented generation hallucination
+    final_top_k: 5
+
+  - name: information_retrieval
+    display_name: Information Retrieval
+    enabled: false
+    queries:
+      - information retrieval
+      - neural information retrieval
+      - search engine ranking
+      - dense retrieval
+      - learning to rank
+    final_top_k: 5

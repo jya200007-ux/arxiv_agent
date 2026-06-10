@@ -1,0 +1,142 @@
+{
+  "session_id": "2026-05-19-10-58-51",
+  "user_query": "介绍一下第5篇",
+  "query_plan": {
+    "need_rewrite": true,
+    "query_specificity": "broad",
+    "semantic_intent": "requesting information about a specific article or paper",
+    "research_context": "academic literature retrieval",
+    "domain_context": [
+      "information retrieval",
+      "academic publishing"
+    ],
+    "is_interdisciplinary": false,
+    "core_keywords": [
+      "introduction",
+      "article",
+      "paper"
+    ],
+    "normalized_topic": "retrieval of specific academic article",
+    "keyword_queries": [
+      "introduction to academic article",
+      "specific paper information",
+      "retrieve academic paper details",
+      "article summary retrieval",
+      "academic literature introduction"
+    ],
+    "include_keywords": [
+      "introduction",
+      "article",
+      "paper"
+    ],
+    "exclude_keywords": [
+      "general overview",
+      "non-academic"
+    ],
+    "source": "llm",
+    "reason": "The input is vague and lacks specific context, so it has been interpreted as a request for information about a specific academic article or paper."
+  },
+  "result_markdown": "# 学术检索结果\n\n**用户输入：** 介绍一下第5篇\n**规范化主题：** retrieval of specific academic article\n**语义意图：** requesting information about a specific article or paper\n**研究语境：** academic literature retrieval\n**领域语境：** information retrieval, academic publishing\n**核心关键词：** introduction, article, paper\n**原始召回论文数：** 50\n**去重后论文数：** 36\n**入选论文数：** 5\n\n## 检索计划\n\n1. introduction to academic article\n2. specific paper information\n3. retrieve academic paper details\n4. article summary retrieval\n5. academic literature introduction\n\n## 检索统计\n\n- introduction to academic article：成功，返回 10 篇\n- specific paper information：成功，返回 10 篇\n- retrieve academic paper details：成功，返回 10 篇\n- article summary retrieval：成功，返回 10 篇\n- academic literature introduction：成功，返回 10 篇\n\n## 入选论文\n\n### 1. Consistency, unanimity, and the Borda rule in social ranking\n\n- **作者：** Takahiro Suzuki, Stefano Moretti, Rachel Ruellé\n- **发表时间：** 2026-05-18T11:19:46+00:00\n- **链接：** https://arxiv.org/abs/2605.18228v1\n- **RRF 分数：** 0.047619\n- **匹配查询：**\n  - introduction to academic article\n  - specific paper information\n  - article summary retrieval\n\n**摘要：**\n[EXTERNAL CONTENT] The social ranking is a recently proposed framework for evaluating the power of individuals according to the performance ranking of their coalitions. Although its origin can be traced to the classical power indices in simple games, social ranking approaches carry out this evaluation within the ordinal framework of social choice theory. This article introduces the Borda rule into social ranking. Specifically, we focus on two essential properties of the Borda rule--consistency a...\n\n---\n\n### 2. 3D CO-TALIF distribution above a micro cavity discharge: A systematic approach for plasma catalysis\n\n- **作者：** Henrik van Impel, Oliver Krettek, David Steuer, Volker Schulz-von der Gathen, Marc Böke, Judith Golda\n- **发表时间：** 2026-05-18T11:03:50+00:00\n- **链接：** https://arxiv.org/abs/2605.18217v1\n- **RRF 分数：** 0.047619\n- **匹配查询：**\n  - academic literature introduction\n\n**摘要：**\n[EXTERNAL CONTENT] We investigate a micro cavity plasma array (MCPA) reactor operated at atmospheric pressure, offering excellent diagnostic accessibility and flexible opportunities for catalyst integration. Dissociation processes, such as $\\mathrm{CO}$ production from $\\mathrm{CO}_{2}$ diluted in helium, are studied. The diagnostic setup, combining TALIF with an ICCD camera, enables three-dimensional spatially resolved measurements of $\\mathrm{CO}$ number densities above the $\\mathrm{CO}$-gener...\n\n---\n\n### 3. Sharp error estimates in stochastic homogenization of parabolic systems with time-dependent coefficients\n\n- **作者：** Jun Geng, Qiang Xu\n- **发表时间：** 2026-05-18T10:42:47+00:00\n- **链接：** https://arxiv.org/abs/2605.18201v1\n- **RRF 分数：** 0.045455\n- **匹配查询：**\n  - introduction to academic article\n  - retrieve academic paper details\n  - article summary retrieval\n\n**摘要：**\n[EXTERNAL CONTENT] This article mainly proves the existence of stationary correctors under space-time spectral gap conditions, which exhibit different properties from those of elliptic operator correctors. Additionally, new flux correctors and their fluctuation estimates are introduced.Based on this, we obtain the optimal homogenization error in the sense of strong and weak norms on C1 cylinders by using the duality and distance-weighted arguments, in which the (weighted) annealed Calderon-Zygmu...\n\n---\n\n### 4. A Simplex Witness Certificate for Constant Collapse in Variational Autoencoders\n\n- **作者：** Zegu Zhang, Jianhua Peng, Jian Zhang\n- **发表时间：** 2026-05-18T11:09:22+00:00\n- **链接：** https://arxiv.org/abs/2605.18224v1\n- **RRF 分数：** 0.045455\n- **匹配查询：**\n  - specific paper information\n\n**摘要：**\n[EXTERNAL CONTENT] This note studies exact constant collapse in variational autoencoders, where the encoder mean becomes independent of the input. The goal is to make this specific failure mode pre-designable, monitorable during training, and certifiable after training. The prior is kept as the standard Gaussian. Given a fixed teacher posterior, we attach to the latent mean a fixed simplex witness head. The resulting teacher-student alignment loss has an exact constant-predictor baseline equal t...\n\n---\n\n### 5. The Dynamics of Policy Gradient in Social Dilemmas with Partner Selection\n\n- **作者：** Benedict Russell, Chin-wing Leung, Paolo Turrini\n- **发表时间：** 2026-05-18T10:26:50+00:00\n- **链接：** https://arxiv.org/abs/2605.18185v1\n- **RRF 分数：** 0.045455\n- **匹配查询：**\n  - academic literature introduction\n\n**摘要：**\n[EXTERNAL CONTENT] In social dilemmas self-interested learning agents face the choice between the societal benefit of cooperation and the immediate reward of defection. Significant evidence exists on the benefits of assortment mechanisms such as partner selection for the emergence of cooperation, but this is largely available through agent-based simulations. In this paper, we provide an analytical solution to the problem, studying the policy-gradient dynamics in a multi-agent environment with pa...\n\n---",
+  "selected_papers": [
+    {
+      "title": "Consistency, unanimity, and the Borda rule in social ranking",
+      "authors": "Takahiro Suzuki, Stefano Moretti, Rachel Ruellé",
+      "summary": "[EXTERNAL CONTENT] The social ranking is a recently proposed framework for evaluating the power of individuals according to the performance ranking of their coalitions. Although its origin can be traced to the classical power indices in simple games, social ranking approaches carry out this evaluation within the ordinal framework of social choice theory. This article introduces the Borda rule into social ranking. Specifically, we focus on two essential properties of the Borda rule--consistency and closeness to unanimity--and investigate the social ranking solutions (SRSs) satisfying these properties. Among several possible definitions of the Borda rule as an SRS, we characterize one of such solutions by (a weak version of) consistency, closeness to unanimity (under the linear and symmetric domain), neutrality (i.e., names of the individuals do not matter), and independence of perfunctory participation (i.e., adding a perfunctory coalition into the worst class of the coalitional ranking does not affect the social ranking). We therefore propose a new Borda-type SRS for evaluating the competence of individuals in coalitional contexts.",
+      "url": "https://arxiv.org/abs/2605.18228v1",
+      "published": "2026-05-18T11:19:46+00:00",
+      "matched_queries": [
+        "introduction to academic article",
+        "specific paper information",
+        "article summary retrieval"
+      ],
+      "retrieval_sources": [
+        {
+          "source": "arxiv_mcp",
+          "query": "introduction to academic article",
+          "rank": 1
+        }
+      ],
+      "rrf_score": 0.047619047619047616,
+      "rank": 1
+    },
+    {
+      "title": "3D CO-TALIF distribution above a micro cavity discharge: A systematic approach for plasma catalysis",
+      "authors": "Henrik van Impel, Oliver Krettek, David Steuer, Volker Schulz-von der Gathen, Marc Böke, Judith Golda",
+      "summary": "[EXTERNAL CONTENT] We investigate a micro cavity plasma array (MCPA) reactor operated at atmospheric pressure, offering excellent diagnostic accessibility and flexible opportunities for catalyst integration. Dissociation processes, such as $\\mathrm{CO}$ production from $\\mathrm{CO}_{2}$ diluted in helium, are studied. The diagnostic setup, combining TALIF with an ICCD camera, enables three-dimensional spatially resolved measurements of $\\mathrm{CO}$ number densities above the $\\mathrm{CO}$-generating discharges. The measured distributions are compared to a basic three-dimensional diffusion model, showing good agreement and revealing the dominant transport mechanisms. Flow variation studies indicate that the gas flow inside the reactor follows a laminar, Poiseuille-like profile, while the transport behavior is consistent with literature values for the diffusion coefficient of $\\mathrm{CO}$, further validating the model. The high estimated local dissociation within the MCPA discharges (about $40\\%$) results in saturation of $\\mathrm{CO}$ production under increasing voltage. Combined with complementary diagnostics developed for this discharge, including measurements of surface charges, electric fields, and atomic oxygen, this approach provides a suitable platform for systematic studies of plasma catalyst interactions.",
+      "url": "https://arxiv.org/abs/2605.18217v1",
+      "published": "2026-05-18T11:03:50+00:00",
+      "matched_queries": [
+        "academic literature introduction"
+      ],
+      "retrieval_sources": [
+        {
+          "source": "arxiv_mcp",
+          "query": "academic literature introduction",
+          "rank": 1
+        }
+      ],
+      "rrf_score": 0.047619047619047616,
+      "rank": 2
+    },
+    {
+      "title": "Sharp error estimates in stochastic homogenization of parabolic systems with time-dependent coefficients",
+      "authors": "Jun Geng, Qiang Xu",
+      "summary": "[EXTERNAL CONTENT] This article mainly proves the existence of stationary correctors under space-time spectral gap conditions, which exhibit different properties from those of elliptic operator correctors. Additionally, new flux correctors and their fluctuation estimates are introduced.Based on this, we obtain the optimal homogenization error in the sense of strong and weak norms on C1 cylinders by using the duality and distance-weighted arguments, in which the (weighted) annealed Calderon-Zygmund estimates coupled with a novel form of the minimal radius are developed. Throughout the paper, no small-scale smoothness of the coefficients is used.",
+      "url": "https://arxiv.org/abs/2605.18201v1",
+      "published": "2026-05-18T10:42:47+00:00",
+      "matched_queries": [
+        "introduction to academic article",
+        "retrieve academic paper details",
+        "article summary retrieval"
+      ],
+      "retrieval_sources": [
+        {
+          "source": "arxiv_mcp",
+          "query": "introduction to academic article",
+          "rank": 2
+        }
+      ],
+      "rrf_score": 0.045454545454545456,
+      "rank": 3
+    },
+    {
+      "title": "A Simplex Witness Certificate for Constant Collapse in Variational Autoencoders",
+      "authors": "Zegu Zhang, Jianhua Peng, Jian Zhang",
+      "summary": "[EXTERNAL CONTENT] This note studies exact constant collapse in variational autoencoders, where the encoder mean becomes independent of the input. The goal is to make this specific failure mode pre-designable, monitorable during training, and certifiable after training. The prior is kept as the standard Gaussian. Given a fixed teacher posterior, we attach to the latent mean a fixed simplex witness head. The resulting teacher-student alignment loss has an exact constant-predictor baseline equal to the teacher information. If the alignment loss is below this baseline, the latent mean cannot be input-independent constant collapsed.\n  The simplex witness also has a closed-form inverse. Any full-support teacher posterior can be represented by embedding its centered log-odds into the latent space. This gives an explicit latent energy cost and explains when the alignment loss can be made small. A computable view gap handles the case where teacher targets are computed from a different view. Thus exact constant collapse is converted from an after-the-fact training pathology into a design-and-certificate problem.",
+      "url": "https://arxiv.org/abs/2605.18224v1",
+      "published": "2026-05-18T11:09:22+00:00",
+      "matched_queries": [
+        "specific paper information"
+      ],
+      "retrieval_sources": [
+        {
+          "source": "arxiv_mcp",
+          "query": "specific paper information",
+          "rank": 2
+        }
+      ],
+      "rrf_score": 0.045454545454545456,
+      "rank": 4
+    },
+    {
+      "title": "The Dynamics of Policy Gradient in Social Dilemmas with Partner Selection",
+      "authors": "Benedict Russell, Chin-wing Leung, Paolo Turrini",
+      "summary": "[EXTERNAL CONTENT] In social dilemmas self-interested learning agents face the choice between the societal benefit of cooperation and the immediate reward of defection. Significant evidence exists on the benefits of assortment mechanisms such as partner selection for the emergence of cooperation, but this is largely available through agent-based simulations. In this paper, we provide an analytical solution to the problem, studying the policy-gradient dynamics in a multi-agent environment with partner selection. We show how partner selection changes the opponent distribution and hence the reward landscape, and prove this promotes cooperation under simple rules known from the literature. In particular, we find that population variance is a necessary condition for cooperation to emerge. Using a two-dimensional Wiener process, we extend the dynamics to capture the stochastic effects of partner selection and the resulting opponent distribution. We derive a sufficient condition for the population to be cooperation-promoting and prove the existence of a stationary distribution. Simulations confirm that the stochastic model accurately captures the policy-gradient dynamics and clarifies how the learning rate affects the emergence of cooperation.",
+      "url": "https://arxiv.org/abs/2605.18185v1",
+      "published": "2026-05-18T10:26:50+00:00",
+      "matched_queries": [
+        "academic literature introduction"
+      ],
+      "retrieval_sources": [
+        {
+          "source": "arxiv_mcp",
+          "query": "academic literature introduction",
+          "rank": 2
+        }
+      ],
+      "rrf_score": 0.045454545454545456,
+      "rank": 5
+    }
+  ],
+  "created_at": "2026-05-19T10:58:51"
+}
